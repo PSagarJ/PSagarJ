@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Every man's work, whether it be literature or music or pictures or architecture or anything else, is always a portrait of himself." — Samuel Butler</i>
+<i>"Meditate. It won't be fun but it will surface what you need to deal with." — Naval Ravikant</i>
 <!--QUOTE_END-->
 </p>
 
