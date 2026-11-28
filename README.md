@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Meditate. It won't be fun but it will surface what you need to deal with." — Naval Ravikant</i>
+<i>"The most important single ingredient in the formula of success is knowing how to get along with people." — Theodore Roosevelt</i>
 <!--QUOTE_END-->
 </p>
 
