@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The most important single ingredient in the formula of success is knowing how to get along with people." — Theodore Roosevelt</i>
+<i>"Formal education will make you a living, self-education will make you a fortune." — Jim Rohn</i>
 <!--QUOTE_END-->
 </p>
 
