@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Make failure your teacher, not your undertaker." — Zig Ziglar</i>
+<i>"A strong man overcomes an obstacle, a wise man goes the whole way." — Zen Proverb</i>
 <!--QUOTE_END-->
 </p>
 
