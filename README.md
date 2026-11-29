@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Formal education will make you a living, self-education will make you a fortune." — Jim Rohn</i>
+<i>"Make failure your teacher, not your undertaker." — Zig Ziglar</i>
 <!--QUOTE_END-->
 </p>
 
