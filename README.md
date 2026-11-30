@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Hope and fear come from feeling that we lack something; they come from a sense of poverty." — Pema Chodron</i>
+<i>"It's easier to go down a hill than up it but the view is much better at the top." — Henry Ward Beecher</i>
 <!--QUOTE_END-->
 </p>
 
