@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A strong man overcomes an obstacle, a wise man goes the whole way." — Zen Proverb</i>
+<i>"Hope and fear come from feeling that we lack something; they come from a sense of poverty." — Pema Chodron</i>
 <!--QUOTE_END-->
 </p>
 
