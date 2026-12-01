@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"It's easier to go down a hill than up it but the view is much better at the top." — Henry Ward Beecher</i>
+<i>"Repetition does not transform a lie into a truth." — Franklin D. Roosevelt</i>
 <!--QUOTE_END-->
 </p>
 
