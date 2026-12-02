@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Repetition does not transform a lie into a truth." — Franklin D. Roosevelt</i>
+<i>"It's good to learn from your mistakes. It's better to learn from other people's mistakes." — Warren Buffett</i>
 <!--QUOTE_END-->
 </p>
 
