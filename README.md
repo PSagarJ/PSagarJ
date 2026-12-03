@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"It's good to learn from your mistakes. It's better to learn from other people's mistakes." — Warren Buffett</i>
+<i>"The time is now, the place is here. Stay in the present." — Dan Millman</i>
 <!--QUOTE_END-->
 </p>
 
