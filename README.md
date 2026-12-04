@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The time is now, the place is here. Stay in the present." — Dan Millman</i>
+<i>"The quicker you let go of old cheese, the sooner you find new cheese." — Spencer Johnson</i>
 <!--QUOTE_END-->
 </p>
 
