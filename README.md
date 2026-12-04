@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The quicker you let go of old cheese, the sooner you find new cheese." — Spencer Johnson</i>
+<i>"You can avoid reality, but you cannot avoid the consequences of avoiding reality." — Ayn Rand</i>
 <!--QUOTE_END-->
 </p>
 
