@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Whenever you find yourself on the side of the majority, it is time to reform." — Mark Twain</i>
+<i>"How you think when you lose determines how long it will be until you win." — Gilbert Chesterton</i>
 <!--QUOTE_END-->
 </p>
 
