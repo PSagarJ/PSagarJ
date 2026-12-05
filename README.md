@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Life is a long lesson in humility." — James Matthew Barrie</i>
+<i>"Whenever you find yourself on the side of the majority, it is time to reform." — Mark Twain</i>
 <!--QUOTE_END-->
 </p>
 
