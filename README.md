@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"You can avoid reality, but you cannot avoid the consequences of avoiding reality." — Ayn Rand</i>
+<i>"Life is a long lesson in humility." — James Matthew Barrie</i>
 <!--QUOTE_END-->
 </p>
 
