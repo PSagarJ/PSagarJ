@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"How you think when you lose determines how long it will be until you win." — Gilbert Chesterton</i>
+<i>"Confidence is the greatest friend." — Lao Tzu</i>
 <!--QUOTE_END-->
 </p>
 
