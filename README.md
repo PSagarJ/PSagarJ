@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Confidence is the greatest friend." — Lao Tzu</i>
+<i>"There's no coming to consciousness without pain" — Carl Jung</i>
 <!--QUOTE_END-->
 </p>
 
