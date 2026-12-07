@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"There's no coming to consciousness without pain" — Carl Jung</i>
+<i>"Sometimes letting things go is an act of far greater power than defending or hanging on." — Eckhart Tolle</i>
 <!--QUOTE_END-->
 </p>
 
