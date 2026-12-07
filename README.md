@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Sometimes letting things go is an act of far greater power than defending or hanging on." — Eckhart Tolle</i>
+<i>"Nothing ever goes away until it has taught us what we need to know." — Pema Chodron</i>
 <!--QUOTE_END-->
 </p>
 
