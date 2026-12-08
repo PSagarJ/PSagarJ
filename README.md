@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A vital part of the happiness formula is self-discipline. Whoever conquers himself knows deep happiness that fills the heart with joy." — Norman Vincent Peale</i>
+<i>"Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to focus." — Alexander Graham Bell</i>
 <!--QUOTE_END-->
 </p>
 
