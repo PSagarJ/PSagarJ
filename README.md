@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Nothing ever goes away until it has taught us what we need to know." — Pema Chodron</i>
+<i>"A vital part of the happiness formula is self-discipline. Whoever conquers himself knows deep happiness that fills the heart with joy." — Norman Vincent Peale</i>
 <!--QUOTE_END-->
 </p>
 
