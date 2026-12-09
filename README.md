@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to focus." — Alexander Graham Bell</i>
+<i>"Routine life is unbearable, and most people only think about how to escape into the world of fantasy and dreams." — Robert Greene</i>
 <!--QUOTE_END-->
 </p>
 
