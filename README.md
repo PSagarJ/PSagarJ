@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Routine life is unbearable, and most people only think about how to escape into the world of fantasy and dreams." — Robert Greene</i>
+<i>"The only thing new in the world is the history you do not know." — Harry S. Truman</i>
 <!--QUOTE_END-->
 </p>
 
