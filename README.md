@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The only thing new in the world is the history you do not know." — Harry S. Truman</i>
+<i>"Risk comes from not knowing what you're doing." — Warren Buffett</i>
 <!--QUOTE_END-->
 </p>
 
