@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Risk comes from not knowing what you're doing." — Warren Buffett</i>
+<i>"Even if you're sure you can win, be careful that you can live with what you lose." — Gary Keller</i>
 <!--QUOTE_END-->
 </p>
 
