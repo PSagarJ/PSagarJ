@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Those who have subdued their ego understand that it doesn't degrade you when others treat you poorly; it degrades them." — Ryan Holiday</i>
+<i>"We can see through others only when we can see through ourselves." — Bruce Lee</i>
 <!--QUOTE_END-->
 </p>
 
