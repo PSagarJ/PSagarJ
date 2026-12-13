@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Experience is simply the name we give our mistakes." — Oscar Wilde</i>
+<i>"Those who have subdued their ego understand that it doesn't degrade you when others treat you poorly; it degrades them." — Ryan Holiday</i>
 <!--QUOTE_END-->
 </p>
 
