@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"We can see through others only when we can see through ourselves." — Bruce Lee</i>
+<i>"Don't spend major time on minor things." — Jim Rohn</i>
 <!--QUOTE_END-->
 </p>
 
