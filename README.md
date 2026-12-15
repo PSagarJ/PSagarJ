@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Don't spend major time on minor things." — Jim Rohn</i>
+<i>"Who you are is defined by what you're willing to struggle for." — Mark Manson</i>
 <!--QUOTE_END-->
 </p>
 
