@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"If you get up one more time than you fall, you will make it through." — Chinese Proverb</i>
+<i>"As a man thinketh in his heart, so shall he be." — James Allen</i>
 <!--QUOTE_END-->
 </p>
 
