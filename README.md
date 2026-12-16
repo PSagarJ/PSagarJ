@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Who you are is defined by what you're willing to struggle for." — Mark Manson</i>
+<i>"Make your life a mission - not an intermission." — Unknown</i>
 <!--QUOTE_END-->
 </p>
 
