@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Make your life a mission - not an intermission." — Unknown</i>
+<i>"If you get up one more time than you fall, you will make it through." — Chinese Proverb</i>
 <!--QUOTE_END-->
 </p>
 
