@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"There is a wisdom of the head, and there is a wisdom of the heart." — Charles Dickens</i>
+<i>"A flower falls, even though we love it; and a weed grows, even though we do not love it." — Dogen</i>
 <!--QUOTE_END-->
 </p>
 
