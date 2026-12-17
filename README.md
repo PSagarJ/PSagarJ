@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"As a man thinketh in his heart, so shall he be." — James Allen</i>
+<i>"The best way to predict the future is to create it." — Abraham Lincoln</i>
 <!--QUOTE_END-->
 </p>
 
