@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The best way to predict the future is to create it." — Abraham Lincoln</i>
+<i>"There is a wisdom of the head, and there is a wisdom of the heart." — Charles Dickens</i>
 <!--QUOTE_END-->
 </p>
 
