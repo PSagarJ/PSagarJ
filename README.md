@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A flower falls, even though we love it; and a weed grows, even though we do not love it." — Dogen</i>
+<i>"Even the finest sword plunged into salt water will eventually rust." — Sun Tzu</i>
 <!--QUOTE_END-->
 </p>
 
