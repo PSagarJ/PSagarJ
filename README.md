@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A good system shortens the road to the goal." — Orison Swett Marden</i>
+<i>"Character is doing what you don't want to do but know you should do." — Joyce Meyer</i>
 <!--QUOTE_END-->
 </p>
 
