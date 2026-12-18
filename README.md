@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Even the finest sword plunged into salt water will eventually rust." — Sun Tzu</i>
+<i>"If you tell the truth, you don't have to remember anything." — Mark Twain</i>
 <!--QUOTE_END-->
 </p>
 
