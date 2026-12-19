@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Character is doing what you don't want to do but know you should do." — Joyce Meyer</i>
+<i>"Every time we liberate a woman, we liberate a man." — Margaret Mead</i>
 <!--QUOTE_END-->
 </p>
 
