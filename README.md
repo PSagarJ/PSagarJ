@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"If he cannot stop the mind that seeks after fame and profit, he will spend his life without finding peace." — Dogen</i>
+<i>"It is what we make out of what we have, not what we are given, that separates one person from another." — Nelson Mandela</i>
 <!--QUOTE_END-->
 </p>
 
