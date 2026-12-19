@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"It is what we make out of what we have, not what we are given, that separates one person from another." — Nelson Mandela</i>
+<i>"Do not look for a sanctuary in anyone except your self." — Buddha</i>
 <!--QUOTE_END-->
 </p>
 
