@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The most important single ingredient in the formula of success is knowing how to get along with people." — Theodore Roosevelt</i>
+<i>"If he cannot stop the mind that seeks after fame and profit, he will spend his life without finding peace." — Dogen</i>
 <!--QUOTE_END-->
 </p>
 
