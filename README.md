@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Every time we liberate a woman, we liberate a man." — Margaret Mead</i>
+<i>"The most important single ingredient in the formula of success is knowing how to get along with people." — Theodore Roosevelt</i>
 <!--QUOTE_END-->
 </p>
 
