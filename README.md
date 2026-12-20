@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Do not look for a sanctuary in anyone except your self." — Buddha</i>
+<i>"Freeing oneself from words is liberation." — Bodhidharma</i>
 <!--QUOTE_END-->
 </p>
 
