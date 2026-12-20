@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Freeing oneself from words is liberation." — Bodhidharma</i>
+<i>"To plant a garden is to believe in tomorrow." — Audrey Hepburn</i>
 <!--QUOTE_END-->
 </p>
 
