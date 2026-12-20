@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Excellence is not a skill. It is an attitude." — Ralph Marston</i>
+<i>"Life moves on and so should we." — Spencer Johnson</i>
 <!--QUOTE_END-->
 </p>
 
