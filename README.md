@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The person who is his own master cannot tolerate another boss." — Chinese Proverb</i>
+<i>"The first step toward getting somewhere is to decide that you are not going to stay where you are." — Unknown</i>
 <!--QUOTE_END-->
 </p>
 
