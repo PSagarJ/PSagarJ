@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Bloom where you are planted!" — Mary Engelbreit</i>
+<i>"The more something threatens your identity, the more you will avoid it." — Mark Manson</i>
 <!--QUOTE_END-->
 </p>
 
