@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The first step toward getting somewhere is to decide that you are not going to stay where you are." — Unknown</i>
+<i>"Bloom where you are planted!" — Mary Engelbreit</i>
 <!--QUOTE_END-->
 </p>
 
