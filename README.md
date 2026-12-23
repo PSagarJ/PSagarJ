@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"We ordinary people must forge our own beauty." — Kenji Miyazawa</i>
+<i>"Try all things, hold fast that which is good." — John Locke</i>
 <!--QUOTE_END-->
 </p>
 
