@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The more something threatens your identity, the more you will avoid it." — Mark Manson</i>
+<i>"We ordinary people must forge our own beauty." — Kenji Miyazawa</i>
 <!--QUOTE_END-->
 </p>
 
