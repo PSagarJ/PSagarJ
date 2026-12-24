@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"We live only now. Everything else is either passed or is unknown." — Marcus Aurelius</i>
+<i>"When things go wrong, don't go with them." — Elvis Presley</i>
 <!--QUOTE_END-->
 </p>
 
