@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Try all things, hold fast that which is good." — John Locke</i>
+<i>"We live only now. Everything else is either passed or is unknown." — Marcus Aurelius</i>
 <!--QUOTE_END-->
 </p>
 
