@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"When things go wrong, don't go with them." — Elvis Presley</i>
+<i>"If there is a book that you want to read, but it hasn't been written yet, then you must write it." — Toni Morrison</i>
 <!--QUOTE_END-->
 </p>
 
