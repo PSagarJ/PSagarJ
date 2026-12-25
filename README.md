@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"We will now discuss in a little more detail the Struggle for Existence." — Charles Darwin</i>
+<i>"Keep true. Never be ashamed of doing right. Decide what you think is right and stick to it." — George Eliot</i>
 <!--QUOTE_END-->
 </p>
 
