@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Keep true. Never be ashamed of doing right. Decide what you think is right and stick to it." — George Eliot</i>
+<i>"Inspiration exists, but it has to find you working." — Pablo Picasso</i>
 <!--QUOTE_END-->
 </p>
 
