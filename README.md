@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"If there is a book that you want to read, but it hasn't been written yet, then you must write it." — Toni Morrison</i>
+<i>"We will now discuss in a little more detail the Struggle for Existence." — Charles Darwin</i>
 <!--QUOTE_END-->
 </p>
 
