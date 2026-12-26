@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"If you want to change how you see your problems, you have to change what you value and/or how you measure failure/success." — Mark Manson</i>
+<i>"Laziness may appear attractive, but work gives satisfaction." — Anne Frank</i>
 <!--QUOTE_END-->
 </p>
 
