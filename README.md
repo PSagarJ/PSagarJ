@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Inspiration exists, but it has to find you working." — Pablo Picasso</i>
+<i>"Nothing in this world is worth having or worth doing unless it means effort, pain, difficulty." — Theodore Roosevelt</i>
 <!--QUOTE_END-->
 </p>
 
