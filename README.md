@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Nothing in this world is worth having or worth doing unless it means effort, pain, difficulty." — Theodore Roosevelt</i>
+<i>"Learn to use your emotions to think, not think with your emotions." — Robert Kiyosaki</i>
 <!--QUOTE_END-->
 </p>
 
