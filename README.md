@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Laziness may appear attractive, but work gives satisfaction." — Anne Frank</i>
+<i>"Not everything that weighs you down is yours to carry." — Unknown</i>
 <!--QUOTE_END-->
 </p>
 
