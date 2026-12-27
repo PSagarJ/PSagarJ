@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"We suffer more often in imagination than in reality." — Seneca</i>
+<i>"Not all those who wander are lost." — J.R.R. Tolkien</i>
 <!--QUOTE_END-->
 </p>
 
