@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Not everything that weighs you down is yours to carry." — Unknown</i>
+<i>"We suffer more often in imagination than in reality." — Seneca</i>
 <!--QUOTE_END-->
 </p>
 
