@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The key to success is to focus our conscious mind on things we desire not things we fear." — Brian Tracy</i>
+<i>"The whole is greater than the sum of its parts." — Aristotle</i>
 <!--QUOTE_END-->
 </p>
 
