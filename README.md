@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The whole is greater than the sum of its parts." — Aristotle</i>
+<i>"We're responsible for everything that happens to us." — Yanni</i>
 <!--QUOTE_END-->
 </p>
 
