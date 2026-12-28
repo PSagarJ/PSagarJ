@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Not all those who wander are lost." — J.R.R. Tolkien</i>
+<i>"The key to success is to focus our conscious mind on things we desire not things we fear." — Brian Tracy</i>
 <!--QUOTE_END-->
 </p>
 
