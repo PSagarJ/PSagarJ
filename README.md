@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Go for it now. The future is promised to no one." — Wayne Dyer</i>
+<i>"Learn the rules like a pro, so you can break them like an artist." — Pablo Picasso</i>
 <!--QUOTE_END-->
 </p>
 
