@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Learn the rules like a pro, so you can break them like an artist." — Pablo Picasso</i>
+<i>"A change is brought about because ordinary people do extraordinary things." — Barack Obama</i>
 <!--QUOTE_END-->
 </p>
 
