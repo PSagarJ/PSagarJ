@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"We're responsible for everything that happens to us." — Yanni</i>
+<i>"Go for it now. The future is promised to no one." — Wayne Dyer</i>
 <!--QUOTE_END-->
 </p>
 
