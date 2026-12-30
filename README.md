@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A change is brought about because ordinary people do extraordinary things." — Barack Obama</i>
+<i>"You know you are on the road to success if you would do your job and not be paid for it." — Oprah Winfrey</i>
 <!--QUOTE_END-->
 </p>
 
