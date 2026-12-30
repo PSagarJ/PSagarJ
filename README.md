@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"The number one cause of failure is the fear of failure." — Steve Harvey</i>
+<i>"Happiness depends upon ourselves." — Aristotle</i>
 <!--QUOTE_END-->
 </p>
 
