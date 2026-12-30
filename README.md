@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"You know you are on the road to success if you would do your job and not be paid for it." — Oprah Winfrey</i>
+<i>"The number one cause of failure is the fear of failure." — Steve Harvey</i>
 <!--QUOTE_END-->
 </p>
 
