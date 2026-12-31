@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A single dream is more powerful than a thousand realities." — J.R.R. Tolkien</i>
+<i>"Don't let your learning lead to knowledge. Let your learning lead to action." — Jim Rohn</i>
 <!--QUOTE_END-->
 </p>
 
