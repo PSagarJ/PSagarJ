@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Happiness depends upon ourselves." — Aristotle</i>
+<i>"Peace if possible, truth at all costs." — Martin Luther</i>
 <!--QUOTE_END-->
 </p>
 
