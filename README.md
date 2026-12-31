@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Peace if possible, truth at all costs." — Martin Luther</i>
+<i>"A single dream is more powerful than a thousand realities." — J.R.R. Tolkien</i>
 <!--QUOTE_END-->
 </p>
 
