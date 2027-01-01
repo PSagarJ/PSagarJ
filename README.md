@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Happiness is not a goal...it's a by-product of a life well lived." — Eleanor Roosevelt</i>
+<i>"A minute's success pays the failure of years." — Robert Browning</i>
 <!--QUOTE_END-->
 </p>
 
