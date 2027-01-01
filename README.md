@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Don't let your learning lead to knowledge. Let your learning lead to action." — Jim Rohn</i>
+<i>"Take the attitude of a student. Never be too big to ask questions. Never know too much to learn something new." — Og Mandino</i>
 <!--QUOTE_END-->
 </p>
 
