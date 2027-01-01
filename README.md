@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"Take the attitude of a student. Never be too big to ask questions. Never know too much to learn something new." — Og Mandino</i>
+<i>"Happiness is not a goal...it's a by-product of a life well lived." — Eleanor Roosevelt</i>
 <!--QUOTE_END-->
 </p>
 
