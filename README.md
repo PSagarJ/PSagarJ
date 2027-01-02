@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"What is planted in each person's soul will sprout." — Rumi</i>
+<i>"When you rise in the morning, form a resolution to make the day a happy one for a fellow creature." — Sydney Smith</i>
 <!--QUOTE_END-->
 </p>
 
