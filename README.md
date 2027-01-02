@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"A minute's success pays the failure of years." — Robert Browning</i>
+<i>"What is planted in each person's soul will sprout." — Rumi</i>
 <!--QUOTE_END-->
 </p>
 
