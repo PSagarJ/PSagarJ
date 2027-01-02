@@ -7,7 +7,7 @@
 
 <p align="center">
 <!--QUOTE_START-->
-<i>"When you rise in the morning, form a resolution to make the day a happy one for a fellow creature." — Sydney Smith</i>
+<i>"The four P's to success are pressure, persistence, perseverance, and prayer." — Steve Harvey</i>
 <!--QUOTE_END-->
 </p>
 
